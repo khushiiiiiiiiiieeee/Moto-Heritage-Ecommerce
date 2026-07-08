@@ -1,0 +1,32 @@
+.wishlist-btn{
+    position:absolute;
+    top:15px;
+    right:15px;
+
+    width:45px;
+    height:45px;
+
+    border:none;
+    border-radius:50%;
+
+    background:white;
+    color:gray;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.wishlist-btn:hover{
+    transform:scale(1.2);
+}
+
+.wishlist-btn.active{
+    background:red;
+    color:white;
+    box-shadow: 0 0 15px red;
+}

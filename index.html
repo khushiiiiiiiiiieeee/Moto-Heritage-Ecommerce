@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Explore - Moto Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-primary": "#ffffff",
+                        "background": "#fdf8f8",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#444748",
+                        "on-primary-container": "#858383",
+                        "primary": "#000000",
+                        "inverse-primary": "#c8c6c5",
+                        "on-surface": "#1c1b1b",
+                        "outline-variant": "#c4c7c7",
+                        "inverse-surface": "#313030",
+                        "on-secondary-fixed-variant": "#802a00",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary-fixed": "#1c1b1b",
+                        "tertiary-container": "#1b1c1c",
+                        "tertiary": "#000000",
+                        "surface": "#fdf8f8",
+                        "on-background": "#1c1b1b",
+                        "surface-bright": "#fdf8f8",
+                        "outline": "#747878",
+                        "secondary": "#a33800",
+                        "surface-variant": "#e5e2e1",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdbce",
+                        "surface-container-low": "#f7f3f2",
+                        "on-tertiary-container": "#848484",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "secondary-container": "#cd4800",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "secondary-fixed-dim": "#ffb59a",
+                        "on-secondary-container": "#fffbff",
+                        "surface-tint": "#5f5e5e",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#1c1b1b",
+                        "on-primary-fixed-variant": "#474746",
+                        "surface-container": "#f1edec",
+                        "surface-dim": "#ddd9d8",
+                        "inverse-on-surface": "#f4f0ef",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#370e00",
+                        "tertiary-fixed": "#e3e2e2",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface-container-high": "#ebe7e6",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "unit": "4px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Archivo Narrow"],
+                        "body-md": ["Work Sans"],
+                        "headline-md": ["Archivo Narrow"],
+                        "display-lg": ["Archivo Narrow"],
+                        "code-md": ["JetBrains Mono"],
+                        "label-sm": ["JetBrains Mono"],
+                        "body-lg": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "code-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            background-image: 
+                linear-gradient(theme('colors.surface-variant') 1px, transparent 1px),
+                linear-gradient(90deg, theme('colors.surface-variant') 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .tech-border {
+            border: 2px solid theme('colors.primary');
+        }
+        .tech-inset {
+            border-top: 2px solid theme('colors.primary');
+            border-left: 2px solid theme('colors.primary');
+            border-bottom: 2px solid theme('colors.surface-container-highest');
+            border-right: 2px solid theme('colors.surface-container-highest');
+            background-color: theme('colors.surface-container-low');
+        }
+        .stamp-icon {
+            border: 2px solid theme('colors.primary');
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md min-h-screen pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-on-tertiary-fixed text-primary dark:text-primary-fixed font-headline-md text-headline-md w-full top-0 sticky border-b-2 border-primary dark:border-primary-fixed z-40">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<a href="cart.html" aria-label="Cart" class="relative hover:bg-primary-fixed dark:hover:bg-primary-container transition-colors active:translate-y-0.5 active:translate-x-0.5 p-2">
+<span class="material-symbols-outlined text-primary">settings_input_component</span>
+</a>
+<h1 class="font-headline-lg text-headline-lg uppercase tracking-tighter text-primary dark:text-primary-fixed m-0">MOTO HERITAGE</h1>
+<a href="cart.html" aria-label="Cart" class=" relative hover:bg-primary-fixed dark:hover:bg-primary-container transition-colors active:translate-y-0.5 active:translate-x-0.5 p-2">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+<span id="cart-count"
+          class="absolute -top-1 -right-1 bg-red-600 text-white rounded-full px-2 text-xs">
+        0
+    </span>
+</a>
+<button aria-label="Wishlist" class="relative p-2">
+    <span class="material-symbols-outlined text-red-600">favorite</span>
+
+    <span id="wishlist-count"
+          class="absolute -top-1 -right-1 bg-black text-white rounded-full px-2 text-xs">
+        0
+    </span>
+</button>
+</div>
+<!-- Desktop Nav items injected here for wider screens -->
+<nav class="hidden md:flex justify-center border-t-2 border-primary bg-surface-container">
+<a class="px-8 py-3 text-secondary dark:text-secondary-fixed font-bold border-r-2 border-primary border-l-2 bg-primary-fixed" href="#">EXPLORE</a>
+<a class="px-8 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-primary-fixed dark:hover:bg-primary-container transition-colors border-r-2 border-primary font-bold" href="#">GARAGE</a>
+<a class="px-8 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-primary-fixed dark:hover:bg-primary-container transition-colors border-r-2 border-primary font-bold" href="#">ORDERS</a>
+<a class="px-8 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-primary-fixed dark:hover:bg-primary-container transition-colors border-r-2 border-primary font-bold" href="#">PROFILE</a>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 grid grid-cols-4 md:grid-cols-12 gap-gutter">
+<!-- Search Bar -->
+<div class="col-span-4 md:col-span-12 mb-8">
+<div class="tech-inset p-2 flex items-center gap-4 relative">
+<span class="material-symbols-outlined text-outline ml-2">search</span>
+<input
+    id="searchInput"
+    class="w-full bg-transparent border-none font-code-md text-code-md focus:ring-0 text-primary placeholder-outline p-2 uppercase"
+    placeholder="Search Products..."
+    type="text"
+/>
+<div class="absolute right-0 top-0 bottom-0 bg-primary w-12 flex items-center justify-center cursor-pointer hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-primary">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Manufacturers Section -->
+<section class="col-span-4 md:col-span-12 mb-12">
+<div class="flex items-center gap-4 mb-6 border-b-2 border-primary pb-2">
+<span class="stamp-icon w-8 h-8"><span class="material-symbols-outlined text-sm">precision_manufacturing</span></span>
+<h2 class="font-headline-md text-headline-md text-primary uppercase m-0">Shop by Manufacturer</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Honda -->
+<a class="tech-border bg-surface p-6 flex flex-col items-center justify-center gap-4 hover:bg-primary-fixed transition-colors group relative overflow-hidden h-32" href="#">
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: repeating-linear-gradient(45deg, #000 0, #000 1px, transparent 1px, transparent 10px);"></div>
+<span class="font-headline-lg text-headline-lg font-bold tracking-widest text-primary group-hover:scale-105 transition-transform z-10">HONDA</span>
+<span class="font-code-md text-code-md text-secondary border border-secondary px-2 py-1 text-xs absolute bottom-2 right-2 bg-surface">EST. 1948</span>
+</a>
+<!-- Yamaha -->
+<a class="tech-border bg-surface p-6 flex flex-col items-center justify-center gap-4 hover:bg-primary-fixed transition-colors group relative overflow-hidden h-32" href="#">
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: repeating-linear-gradient(-45deg, #000 0, #000 1px, transparent 1px, transparent 10px);"></div>
+<span class="font-headline-lg text-headline-lg font-bold tracking-widest text-primary group-hover:scale-105 transition-transform z-10">YAMAHA</span>
+<span class="font-code-md text-code-md text-secondary border border-secondary px-2 py-1 text-xs absolute bottom-2 right-2 bg-surface">EST. 1955</span>
+</a>
+<!-- Kawasaki -->
+<a class="tech-border bg-surface p-6 flex flex-col items-center justify-center gap-4 hover:bg-primary-fixed transition-colors group relative overflow-hidden h-32" href="#">
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: repeating-linear-gradient(0deg, #000 0, #000 1px, transparent 1px, transparent 10px);"></div>
+<span class="font-headline-lg text-headline-lg font-bold tracking-widest text-primary group-hover:scale-105 transition-transform z-10">KAWASAKI</span>
+<span class="font-code-md text-code-md text-secondary border border-secondary px-2 py-1 text-xs absolute bottom-2 right-2 bg-surface">EST. 1896</span>
+</a>
+<!-- Suzuki -->
+<a class="tech-border bg-surface p-6 flex flex-col items-center justify-center gap-4 hover:bg-primary-fixed transition-colors group relative overflow-hidden h-32" href="#">
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: repeating-linear-gradient(90deg, #000 0, #000 1px, transparent 1px, transparent 10px);"></div>
+<span class="font-headline-lg text-headline-lg font-bold tracking-widest text-primary group-hover:scale-105 transition-transform z-10">SUZUKI</span>
+<span class="font-code-md text-code-md text-secondary border border-secondary px-2 py-1 text-xs absolute bottom-2 right-2 bg-surface">EST. 1909</span>
+</a>
+</div>
+</section>
+<!-- Featured Parts -->
+<section class="col-span-4 md:col-span-12">
+<div class="flex items-center justify-between mb-6 border-b-2 border-primary pb-2">
+<div class="flex items-center gap-4">
+<span class="stamp-icon w-8 h-8"><span class="material-symbols-outlined text-sm">build</span></span>
+<h2 class="font-headline-md text-headline-md text-primary uppercase m-0">Featured Inventory</h2>
+</div>
+<a class="font-code-md text-code-md text-primary hover:text-secondary underline underline-offset-4" href="#">VIEW MANIFEST</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Part Card 1 -->
+<article class="tech-border bg-surface flex flex-col group relative" data-id = "1">
+<div class="border-b-2 border-primary p-2 flex justify-between items-center bg-surface-container">
+<span class="font-code-md text-code-md text-primary font-bold">PT# 16100-304-014</span>
+<span class="font-code-md text-code-md text-on-secondary bg-secondary px-2 py-0.5 border border-primary">NOS</span>
+</div>
+<div class="aspect-square border-b-2 border-primary relative overflow-hidden p-4 bg-surface-bright">
+<img class="w-full h-full object-contain mix-blend-multiply transition-transform group-hover:scale-105" data-alt="A detailed macro photograph of a vintage Keihin motorcycle carburetor, highly polished metal, sitting on an industrial workbench. Harsh, direct workshop lighting casting sharp shadows. The aesthetic is purely mechanical and brutalist, with high contrast between the shiny aluminum and deep black shadows. Colors are monochromatic with a hint of oily residue." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtvXjWYZGcl53Bv0WNUoE_hg1vCND2D6klk0J8WsieWHRcGLbSvEyU0J6r_D6O__CvvgG68GOEIWT7Ud86kq3SNoV-BweowVWfxu30Qi1grhPX9H6F6DifrkHkiIxV16jmmkkkq_Csvdel5MamGNlcrsctUP2ibTORPsdE6QRChKP0tSs2RFLxOX3k62sPEp9mjGQ2pVIgnk74_pz1AyrOR2SySOhkr8oO49lt5xp1oRNe-_4hm_V7AmS4ltBdUsQ90uKliHresqo"/>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+    <button
+    class="wishlist-btn"
+    data-id="1"
+    data-name="Keihin CB350 Carburetor Assy"
+    data-price="450">
+    <span class="material-symbols-outlined">favorite</span>
+</button>
+<h3 class="font-headline-md text-headline-md text-primary mb-2 uppercase leading-tight">Keihin CB350 Carburetor Assy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Original new-old-stock right side carburetor assembly for Honda CB350 twin.</p>
+<div class="flex justify-between items-end mt-auto pt-4 border-t-2 border-surface-variant">
+<span class="font-code-md text-code-md text-primary text-lg font-bold">$450.00</span>
+<button
+class="cart-btn bg-secondary text-on-secondary font-code-md text-code-md px-4 py-2 tech-border hover:bg-on-secondary hover:text-secondary transition-colors"
+data-id="1"
+data-name="Keihin CB350 Carburetor Assy"
+data-price="450">
+ADD TO CART
+</button>
+</div>
+</div>
+</article>
+<!-- Part Card 2 -->
+<article class="tech-border bg-surface flex flex-col group relative " data-id = "2">
+<div class="border-b-2 border-primary p-2 flex justify-between items-center bg-surface-container">
+<span class="font-code-md text-code-md text-primary font-bold">PT# 37250-MW3-731</span>
+<span class="font-code-md text-code-md text-primary bg-primary-fixed px-2 py-0.5 border border-primary">USED - A</span>
+</div>
+<div class="aspect-square border-b-2 border-primary relative overflow-hidden p-4 bg-surface-bright">
+<img class="w-full h-full object-contain mix-blend-multiply transition-transform group-hover:scale-105" data-alt="A close-up product shot of a vintage analog motorcycle tachometer gauge. The dial is black with crisp white numerals and a faded orange needle. The chrome bezel is slightly pitted, reflecting a bright, utilitarian overhead light. The background is stark white to emphasize the mechanical details of the instrument." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCezvZmmWaZufdpGwv5y7RyP_-rqSAb462ioyKyp0efgyJGFRKiU73QQ4gEPaLEv-wVGQPkPwPg0oRjqiguKFjUasIHath5h8MhRgniWq-XI7XPv_bVCZRiGSPWfnQkIP9KrEwjiUWm5QW0pIKmyKgEWcQ1RjR9wfVsGUeD1NzULsceuUQEJOS7NitASasNkOQNyMxkjlrpPUIBc53FTaBf_Jj29pB_hJnD0q3mKwK52MWGPTX0xUMZaOpZZm4vaqh3WJVWWwTOHBs"/>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+    <button
+    class="wishlist-btn"
+    data-id="2"
+    data-name="Nippon Seiki Tachometer"
+    data-price="125">
+    <span class="material-symbols-outlined">favorite</span>
+</button>
+<h3 class="font-headline-md text-headline-md text-primary mb-2 uppercase leading-tight">Nippon Seiki Tachometer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Tested working analog tachometer unit. Shows minor wear on bezel.</p>
+<div class="flex justify-between items-end mt-auto pt-4 border-t-2 border-surface-variant">
+<span class="font-code-md text-code-md text-primary text-lg font-bold">$125.00</span>
+<button
+class="cart-btn bg-secondary text-on-secondary font-code-md text-code-md px-4 py-2 tech-border hover:bg-on-secondary hover:text-secondary transition-colors"
+data-id="2"
+data-name="Nippon Seiki Tachometer"
+data-price="125">
+ADD TO CART
+</button>
+</div>
+</div>
+</article>
+
+<!-- Part Card 3 -->
+<article class="tech-border bg-surface flex flex-col group relative" data-id = "3">
+<div class="border-b-2 border-primary p-2 flex justify-between items-center bg-surface-container">
+<span class="font-code-md text-code-md text-primary font-bold">PT# 61100-341-700XW</span>
+<span class="font-code-md text-code-md text-on-secondary bg-secondary px-2 py-0.5 border border-primary">NOS</span>
+</div>
+<div class="aspect-square border-b-2 border-primary relative overflow-hidden p-4 bg-surface-bright">
+<img class="w-full h-full object-contain mix-blend-multiply transition-transform group-hover:scale-105" data-alt="A pristine vintage chrome motorcycle front fender resting on a distressed wooden crate. The lighting is dramatic, highlighting the perfect curve and mirror finish of the chrome against the rough texture of the wood. The overall mood is industrial and nostalgic, focusing on the high-quality craftsmanship of early Japanese motorcycle parts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc8wk9kJ_CK57BgvA7fXQfaT60TpvuuUKorI9uwtTXGdGg2KXNnpb0ZHm_fqQgbiypR_9o5xF6nUcpk9ztBiCfHcal5xAKZE3EZ1-C3qu-XAdANUjrzVSpNw1gMak6Ow8J_uo1FVVfS3rVw8cSx3XBdul2ZlSmNd0tKhJxqrGyfsTVGPnE7UG5lbGa7pHsjrgaajGvm0onQ2cKsyUF7G8y4AoIlV5ZuA7nXWVGVgloSBs35WdJt5SPdW7K_voKZICjge0RAN2QRp4"/>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+    <button
+    class="wishlist-btn"
+    data-id="3"
+    data-name="CB750 Chrome Front Fender"
+    data-price="385">
+    <span class="material-symbols-outlined">favorite</span>
+</button>
+<h3 class="font-headline-md text-headline-md text-primary mb-2 uppercase leading-tight">CB750 Chrome Front Fender</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Flawless original chrome plating. Still in factory protective wrapping.</p>
+<div class="flex justify-between items-end mt-auto pt-4 border-t-2 border-surface-variant">
+<span class="font-code-md text-code-md text-primary text-lg font-bold">$385.00</span>
+<button
+class="cart-btn bg-secondary text-on-secondary font-code-md text-code-md px-4 py-2 tech-border hover:bg-on-secondary hover:text-secondary transition-colors"
+data-id="3"
+data-name="CB750 Chrome Front Fender"
+data-price="385">
+ADD TO CART
+</button>
+</div>
+</div>
+</article>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface dark:bg-on-tertiary-fixed text-secondary dark:text-secondary-fixed font-label-sm text-label-sm fixed bottom-0 w-full z-50 border-t-2 border-primary dark:border-primary-fixed fixed bottom-0 left-0 w-full z-50 flex justify-around items-stretch h-16 shadow-none">
+<!-- Explore (Active) -->
+<a class="flex flex-col items-center justify-center bg-secondary dark:bg-secondary-container text-on-secondary dark:text-on-secondary-container rounded-none p-2 border-x border-primary flex-1 active:bg-secondary-fixed" href="#">
+<span class="material-symbols-outlined mb-1">search</span>
+<span>EXPLORE</span>
+</a>
+<!-- Garage -->
+<a class="flex flex-col items-center justify-center text-on-surface dark:text-on-surface-variant p-2 flex-1 hover:bg-surface-container-high dark:hover:bg-surface-variant active:bg-secondary-fixed" href="#">
+<span class="material-symbols-outlined mb-1">handyman</span>
+<span>GARAGE</span>
+</a>
+<!-- Orders -->
+<a class="flex flex-col items-center justify-center text-on-surface dark:text-on-surface-variant p-2 flex-1 border-l border-primary hover:bg-surface-container-high dark:hover:bg-surface-variant active:bg-secondary-fixed" href="#">
+<span class="material-symbols-outlined mb-1">receipt_long</span>
+<span>ORDERS</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface dark:text-on-surface-variant p-2 flex-1 border-l border-primary hover:bg-surface-container-high dark:hover:bg-surface-variant active:bg-secondary-fixed" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span>PROFILE</span>
+</a>
+</nav>
+<script src="script.js"></script>
+</body></html>
